@@ -53,6 +53,31 @@
             Her araç için 7 günlük kiralama ücretini hesaplayıp ekrana yazdırın
             Polymorphism kullanılarak tüm araçlari List<Araç> içinde saklayın ve döngü ile işleyin 
             */
+
+            Araba araba = new Araba("Ford", "Ranger", 2026, "34YN297", 3000, 4, "Otomatik");
+
+            ElektrikliAraba elektrikliAraba = new ElektrikliAraba("Tesla", "Y100", 2025, "34YZ240", 5000, 2, "Otomatik", 10000, 500);
+
+            Motosiklet motosiklet = new Motosiklet("Yamaha", "YBR125", 2018, "34TK1152", 1500, 1250, true);
+
+            araba.AracBilgileriniGoster();
+            Console.WriteLine(araba.KiraUcretiHesapla(7));
+
+            Console.WriteLine("--------------------");
+
+            elektrikliAraba.AracBilgileriniGoster();
+            Console.WriteLine(elektrikliAraba.KiraUcretiHesapla(7));
+
+            Console.WriteLine("--------------------");
+
+            motosiklet.AracBilgileriniGoster();
+            Console.WriteLine(motosiklet.KiraUcretiHesapla(7));
+
+            List<Arac> araclar = new List<Arac>();
+            araclar.Add(araba);
+            araclar.Add(elektrikliAraba);
+            araclar.Add(motosiklet);
+
         }
     }
 }

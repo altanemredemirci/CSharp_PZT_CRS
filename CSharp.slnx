@@ -60,4 +60,7 @@
   <Project Path="19_Generic_Mimari/19_Generic_Mimari.csproj" Id="bc244240-6dfe-4732-a12d-a8bd85ee23b3" />
   <Project Path="19_OOP_Generic_2_Overloading/19_OOP_Generic_2_Overloading.csproj" Id="95e4647f-bf26-419d-95db-0eda99340e0b" />
   <Project Path="19_OOP_Generic_3_Inheritance/19_OOP_Generic_3_Inheritance.csproj" Id="3c96955c-0d77-49b6-a50c-657a734a2b48" />
+  <Project Path="19_OOP_Generic_4_Kisitlamalar/19_OOP_Generic_4_Kisitlamalar.csproj" Id="de19ed28-dbf3-476d-bbcf-33d0b9437b8f" />
+  <Project Path="19_OOP_Generic_5_Methods/19_OOP_Generic_5_Methods.csproj" Id="5da7ac0b-24e6-4781-a30a-612608101ca2" />
+  <Project Path="19_OOP_Generic_6_Ornek/19_OOP_Generic_6_Ornek.csproj" Id="5dc1018c-1b24-4a8a-8791-97ed2019f66b" />
 </Solution>
